@@ -1,0 +1,267 @@
+{
+  "selection_on_observables": {
+    "population": {
+      "applicants": 96000,
+      "history": 72000,
+      "evaluation": 24000,
+      "thin_file_share": 0.2995,
+      "legacy_approval_rate": 0.6106,
+      "legacy_thin_file_approval": 0.3295,
+      "observed_bad_rate_in_history": 0.0648,
+      "true_bad_rate_all_applicants": 0.1224
+    },
+    "legacy_policy_on_evaluation": {
+      "bad_rate_of_approved": 0.0657,
+      "thin_file_approval_rate": 0.3347,
+      "profit_per_applicant": 256.6
+    },
+    "methods": {
+      "legacy_bureau_scorecard": {
+        "auc": 0.7338,
+        "auc_thin_file": 0.6453,
+        "predicted_default_rate": 0.1569,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.2339,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0621,
+        "thin_file_approval_rate": 0.3654,
+        "profit_per_applicant": 265.21
+      },
+      "accepts_only": {
+        "auc": 0.7734,
+        "auc_thin_file": 0.7666,
+        "predicted_default_rate": 0.1184,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1348,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0499,
+        "thin_file_approval_rate": 0.5845,
+        "profit_per_applicant": 307.56
+      },
+      "ipw": {
+        "auc": 0.7744,
+        "auc_thin_file": 0.7684,
+        "predicted_default_rate": 0.1206,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1382,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0499,
+        "thin_file_approval_rate": 0.5791,
+        "profit_per_applicant": 308.07
+      },
+      "fuzzy_augmentation_k1.5": {
+        "auc": 0.7813,
+        "auc_thin_file": 0.7724,
+        "predicted_default_rate": 0.1561,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1826,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0487,
+        "thin_file_approval_rate": 0.5319,
+        "profit_per_applicant": 310.46
+      },
+      "oracle_full_truth": {
+        "auc": 0.7891,
+        "auc_thin_file": 0.7814,
+        "predicted_default_rate": 0.1221,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1249,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0467,
+        "thin_file_approval_rate": 0.5962,
+        "profit_per_applicant": 316.52
+      },
+      "test_below_cutoff_3pct_ipw": {
+        "auc": 0.7573,
+        "auc_thin_file": 0.7499,
+        "predicted_default_rate": 0.1249,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1358,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0551,
+        "thin_file_approval_rate": 0.6119,
+        "profit_per_applicant": 289.81
+      }
+    },
+    "test_below_cutoff_cost": {
+      "loans_granted_below_cutoff": 780,
+      "their_bad_rate": 0.2179,
+      "net_profit_of_experiment": -269684.0
+    }
+  },
+  "selection_with_unrecorded_underwriter_judgement": {
+    "population": {
+      "applicants": 96000,
+      "history": 72000,
+      "evaluation": 24000,
+      "thin_file_share": 0.2995,
+      "legacy_approval_rate": 0.5635,
+      "legacy_thin_file_approval": 0.3776,
+      "observed_bad_rate_in_history": 0.0526,
+      "true_bad_rate_all_applicants": 0.1224
+    },
+    "legacy_policy_on_evaluation": {
+      "bad_rate_of_approved": 0.0538,
+      "thin_file_approval_rate": 0.3753,
+      "profit_per_applicant": 272.88
+    },
+    "methods": {
+      "legacy_bureau_scorecard": {
+        "auc": 0.7454,
+        "auc_thin_file": 0.679,
+        "predicted_default_rate": 0.1074,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1263,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0562,
+        "thin_file_approval_rate": 0.4237,
+        "profit_per_applicant": 268.24
+      },
+      "accepts_only": {
+        "auc": 0.7749,
+        "auc_thin_file": 0.7636,
+        "predicted_default_rate": 0.1237,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1269,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0464,
+        "thin_file_approval_rate": 0.5559,
+        "profit_per_applicant": 294.43
+      },
+      "ipw": {
+        "auc": 0.7693,
+        "auc_thin_file": 0.7507,
+        "predicted_default_rate": 0.1271,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1174,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0474,
+        "thin_file_approval_rate": 0.5611,
+        "profit_per_applicant": 287.68
+      },
+      "fuzzy_augmentation_k1.5": {
+        "auc": 0.784,
+        "auc_thin_file": 0.7758,
+        "predicted_default_rate": 0.1688,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1764,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0424,
+        "thin_file_approval_rate": 0.5226,
+        "profit_per_applicant": 306.32
+      },
+      "oracle_full_truth": {
+        "auc": 0.7891,
+        "auc_thin_file": 0.7814,
+        "predicted_default_rate": 0.1221,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1249,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.043,
+        "thin_file_approval_rate": 0.5449,
+        "profit_per_applicant": 302.37
+      },
+      "test_below_cutoff_3pct_ipw": {
+        "auc": 0.7537,
+        "auc_thin_file": 0.7467,
+        "predicted_default_rate": 0.1156,
+        "actual_default_rate": 0.12,
+        "predicted_default_rate_thin": 0.1262,
+        "actual_default_rate_thin": 0.1174,
+        "bad_rate_of_approved": 0.0519,
+        "thin_file_approval_rate": 0.5629,
+        "profit_per_applicant": 271.13
+      }
+    },
+    "test_below_cutoff_cost": {
+      "loans_granted_below_cutoff": 891,
+      "their_bad_rate": 0.2155,
+      "net_profit_of_experiment": -322048.0
+    }
+  },
+  "profit_across_seeds": {
+    "seeds": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "selection_on_observables": {
+      "legacy_bureau_scorecard": {
+        "mean": 267.6,
+        "min": 265.2,
+        "max": 271.4
+      },
+      "accepts_only": {
+        "mean": 309.7,
+        "min": 307.6,
+        "max": 313.4
+      },
+      "ipw": {
+        "mean": 309.0,
+        "min": 306.3,
+        "max": 314.4
+      },
+      "fuzzy_augmentation_k1.5": {
+        "mean": 312.5,
+        "min": 310.5,
+        "max": 316.0
+      },
+      "oracle_full_truth": {
+        "mean": 319.5,
+        "min": 316.5,
+        "max": 324.6
+      },
+      "test_below_cutoff_3pct_ipw": {
+        "mean": 292.3,
+        "min": 286.9,
+        "max": 301.0
+      },
+      "legacy_policy": {
+        "mean": 255.3,
+        "min": 248.5,
+        "max": 260.9
+      },
+      "fuzzy_beats_accepts_only": "4/4"
+    },
+    "selection_with_unrecorded_underwriter_judgement": {
+      "legacy_bureau_scorecard": {
+        "mean": 276.3,
+        "min": 268.2,
+        "max": 290.1
+      },
+      "accepts_only": {
+        "mean": 293.6,
+        "min": 287.4,
+        "max": 297.6
+      },
+      "ipw": {
+        "mean": 285.4,
+        "min": 278.3,
+        "max": 288.6
+      },
+      "fuzzy_augmentation_k1.5": {
+        "mean": 304.1,
+        "min": 299.7,
+        "max": 309.0
+      },
+      "oracle_full_truth": {
+        "mean": 304.4,
+        "min": 301.6,
+        "max": 310.8
+      },
+      "test_below_cutoff_3pct_ipw": {
+        "mean": 270.4,
+        "min": 264.3,
+        "max": 273.2
+      },
+      "legacy_policy": {
+        "mean": 278.2,
+        "min": 272.9,
+        "max": 287.5
+      },
+      "fuzzy_beats_accepts_only": "4/4"
+    }
+  },
+  "bench_seconds": 133.5
+}
